@@ -181,7 +181,7 @@ def build():
     story.append(Paragraph("Efecto de la discretización en clasificadores supervisados", title))
     story.append(
         Paragraph(
-            "Trabajo de Ciencia de Datos · MUIIA · UIMP · Daniel Maldonado · "
+            "Trabajo de Ciencia de Datos · MUIIA · UIMP · Daniel Martín Pérez · "
             f"{date.today().strftime('%d de %B de %Y')}",
             sub,
         )
